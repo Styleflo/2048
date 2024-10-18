@@ -1,0 +1,32 @@
+digraph MonGraphe {
+    rankdir=LR
+    node [shape=circle];
+    graph [splines=polyline];
+
+    A [label="Indent"];
+    B [label="1"];
+    C [label="2"];
+    D [label="3"];
+    E [label="4"];
+    F [label="Start"];
+    G [label="5"];
+    H [label="6"];
+
+    A -> B [label="space, read()"];
+    B -> C [label="space, read()"];
+    C -> D [label="space, read()"];
+    D -> A [label="space, read(), n+=1"];
+
+    A -> E [label="else, read()"];
+    B -> E [label="else, read()"];
+    C -> E [label="else, read()"];
+    D -> E [label="else, read()"];
+
+    E -> F [label="n==m"];
+    E -> F [label="n<0, Erreur"];
+
+    E -> G [label="n>m, n-=1"];
+    G -> E [label="Token('BEGIN')"]
+    E -> H [label="n<m, m-=1"];
+    H -> E [label="Token('END')"]
+}

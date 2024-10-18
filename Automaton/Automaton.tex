@@ -1,0 +1,88 @@
+\documentclass{article}
+
+\usepackage[utf8]{inputenc} 
+\usepackage{graphicx}       
+\usepackage{caption}        
+
+\title{Automates du lexeur}
+\author{Florian Touraine}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+Ce document présente six automates utilisés dans le lexeur avec leur utilité respective. Chaque automate est importé en tant qu'image PNG et est suivi d'une brève description de son utilité.
+
+\section{Automate des commentaires}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Comment/images/Automaton_Comment.png}
+    \caption{Automate pour la gestion des commentaires}
+\end{figure}
+
+\newpage
+
+\section{Automate des strings}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Strings/images/Automaton_Strings.png}
+    \caption{Automate pour la gestion des chaînes de caractères (strings)}
+\end{figure}
+
+\section{Automate des newlines}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Newline/images/Automaton_Newline.png}
+    \caption{Automate pour la gestion des sauts de ligne (newlines)}
+\end{figure}
+
+\section{Automate des indentations}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Indent/images/Automaton_Indent.png}
+    \caption{Automate pour la gestion des indentations}
+\end{figure}
+
+\newpage
+
+\section{Automate des opérateurs}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Operator/images/Automaton_Operator.png}
+    \caption{Automate pour la gestion des opérateurs}
+\end{figure}
+
+\section{Automate des entiers (integers)}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Integer/images/Automaton_Integer.png}
+    \caption{Automate pour la gestion des nombres entiers (integers)}
+\end{figure}
+
+\section{Automate des identifiants (identifiers)}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Identifier/images/Automaton_Identifier.png}
+    \caption{Automate pour la gestion des identifiants (identifiers)}
+\end{figure}
+
+\newpage
+
+\section{Automate des constructeurs}
+
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=1\textwidth]{Automaton_Constructor/images/Automaton_Constructor.png}
+    \caption{Automate pour la gestion des constructeurs}
+\end{figure}
+
+\end{document}

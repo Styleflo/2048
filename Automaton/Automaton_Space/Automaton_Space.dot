@@ -1,0 +1,10 @@
+digraph MonGraphe {
+    rankdir=LR
+    node [shape=circle];
+    graph [splines=polyline];
+
+    A [label="Start"]; 
+
+    A -> A [label="space, read()"];
+    
+}

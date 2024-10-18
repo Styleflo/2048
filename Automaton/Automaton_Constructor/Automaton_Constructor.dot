@@ -1,0 +1,27 @@
+digraph MonGraphe {
+    rankdir=LR
+    node [shape=circle];
+    graph [splines=polyline];
+
+    A [label="Start"];
+    B [label="1"];
+    C [label="2"];
+    D [label="3"];
+    E [label="4"];
+    F [label="5"];
+
+    A -> B [label="alpha, read()"];
+    B -> B [label="alpha, read()"];
+
+    B -> C [label="seek()=space"];
+    C -> E [label="if Pile in KEYWORD"];
+    E -> A [label="Token('CONSTRUCTOR', Pile)"];
+    C -> F [label="if Pile not in KEYWORD"];
+
+    B -> D [label="digit, _, read()"];
+    D -> D [label="digit, _, alpha, read()"];
+    D -> A [label="\", Error"];
+    D -> F [label="seek()=else"];
+    F -> A [label="Token('IDENTIFICATOR', Pile)"];
+    
+}
